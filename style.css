@@ -1,0 +1,201 @@
+body
+{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+.container
+{
+    margin-top: 20px;
+    width: 98%;
+    height: 98%;
+    /* background-color: antiquewhite; */
+    display: flex;
+    flex-direction: row;
+    column-gap: 10%;
+}
+
+#profile
+{
+    box-shadow: 0px 0px 1px;
+    width: 15%;
+    height: 98%;
+    padding-top: 8px;
+}
+#profile h2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#options,#taskStatus
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 85%;
+    padding-left: 10px;
+}
+#taskStatus
+{
+    gap: 60%;
+}
+#log {
+    width: 40px;
+    height: 40px;
+ }
+ #sub
+ {
+    padding-left:15px ;
+    padding-top: 50px;
+ }
+ #tip
+ {
+    margin-top: 50%;
+    margin-left: 5px;
+    padding-left: 5px;
+    width: 89%;
+    height: 20%;
+    background-color:rgb(242, 212, 250) ;
+    border-radius: 10px;
+ }
+ #account
+ {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 20%;
+    margin-top: -35px;
+ }
+ #dp
+ {
+    background-color:rgb(242, 212, 250) ;
+    border-radius: 50px;
+    padding-left: px;
+    margin-left: 5px;
+    padding-top: 10px;
+    width: 23%;
+    text-align: center;
+    height: 28px;
+ }
+ #details
+ {
+    width: 80%;
+    /* border: 2px solid black; */
+ }
+ #task,#hold
+ {
+    margin-left: 10px;
+    display: flex;
+    /* flex-direction:row ; */
+    gap: 10px;
+    width: 98%;
+    height: 30%;
+    /* box-shadow: 2px 2px 2px; */
+ }
+ .taskStatus,#task1
+ {
+    margin-top:30px; 
+    border-radius: 2px;
+    box-shadow: 2px 2px 2px;
+    background-color: aliceblue;
+    width: 30%;
+    height: 70%;
+    padding-left: 10px;
+ }
+ #newTask
+ {
+    float: right;
+    margin-right: 2%;
+    width: 10%;
+    height: 5%;
+    border-radius: 5px;
+    background-color: blue;
+ }
+ #rise
+ {
+    border-radius: 5px;
+    background-color:rgb(242, 212, 250);
+    color: rgb(154, 154, 237);
+ }
+ #search
+ {
+    float:right;
+    margin-right: 2%;
+    width: 18%;
+    height: 35px;
+    padding-left: 30px;
+ }
+ .manager
+ {
+   margin-right: 5%;
+   /* border: 2px solid black; */
+   padding-top: 42px;
+ }
+ #search-icon,#remove
+ {
+   rotate: 360deg;
+   float: right;
+ }
+ #highlight
+ {
+   color:rgb(154, 154, 237)
+ }
+ #remove
+ {
+   rotate: 125deg;
+   margin-right:-17%;
+   border: 2px black;
+   border-radius: 5px;
+   box-shadow: 1px 1px 1px 1px;
+   height: 20px;
+   width: 20px;
+   margin-top: 7px;
+ }
+#search-icon
+{
+   margin-right: -2.5%;
+   margin-top: 0.5%;
+}
+#options:hover
+{
+   background-color:rgb(154, 154, 237) ;
+   border-radius: 5px;
+}
+#task1
+{
+   padding-top: 20px;
+   height: 30%;
+   width: 98%;
+}
+#hold
+{
+   box-shadow: 0px 1px 0px;
+
+}
+.sortContainer {
+
+    display: flex;
+    align-items: center;
+    margin-left: 50%;
+    margin-top: 2.9%;
+    gap: 10px; 
+    font-size: 13px;
+    color: #9298aa;
+}
+
+.sortContainer select {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #25304a;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 8px 5px;
+}
+#out
+{
+      box-shadow: 0px 1px 0px;
+}
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Manager Dashboard </title>
+    <link rel="icon" href="./assert/360_F_712068504_xJssnFcrjhSZY88IR1fgu8hqCfYnjFkf.webp">
+    <link rel="stylesheet"href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="taskManager" id="profile">
+                
+                <h2> 
+                    <img id="log" src="./assert/download.png">
+                    taskflow.
+                </h2>
+                <h4 id="sub">WORKSPACE</h4>
+                <div id="options">
+                    <i class="material-icons">apps</i>
+                   <h4 >All tasks </h4>
+                </div>
+                <br>
+                <div id="options">
+                    <i class="material-icons">schedule</i>
+                    <h4 >pending</h4>
+                </div>
+                <br>
+                <div id="options">
+                    <i class="material-icons">check</i>
+                    <h4 >completed</h4>
+                </div>
+                <br>
+                <div id="tip">
+                    <i class="material-icons" style="color: blue;">auto_awesome</i>
+                    <h4>Small steps add up</h4>
+                    <p>keep moving forward, one task at a time</p>
+                </div> 
+                <br>
+                <div id="account">
+                    <div id="dp">TF</div>
+                    <h5>MyWorkspace <br><small> personal account</small></h5>
+                        
+                </div>
+        </div>
+        <div class="taskManager" id="details">
+            <p id="date"></p>
+            <button onclick="addTask()" id="newTask">+ Addnew task</button>
+            <h1>Good Work Start <span id="highlight">here.</span></h1>
+            <p>plan your day, focus on what matters, and get things done.</p>
+            <div class="sub"  id="task">
+                <div class="taskStatus">
+                    <p id="taskStatus">total task<i class="material-icons" id="icon">apps</i></p>
+                    <h1>1</h1>
+                    <p>tasks in your workspace</p>
+                </div>
+                <div class="taskStatus">
+                    <p id="taskStatus">pending<i class="material-icons" id="icon">schedule</i></p>
+                    <h1>0</h1>
+                    <p>still on your list</p>
+                </div>
+                <div class="taskStatus">
+                    <p id="taskStatus">completed<i class="material-icons" id="icon">check</i></p>
+                    <h1>1</h1>
+                    <p>you've made progress</p>
+                </div>
+                <div class="taskStatus">
+                    <p id="taskStatus">completion rate<i id="rise" class="material-icons" id="icon">north_east</i></p>
+                    <h1>100%</h1>
+                    <input type="range">
+                </div>
+            </div>
+            <div class="sub" id="task1">
+                <input type="search" id="search" placeholder="search task">
+                <i id="remove" class="material-icons">remove</i>
+                <i id="search-icon" class="material-icons" id="search">search</i>
+                <p>STAY ORGANIZED  </p>
+                <h3>Your tasks</h3>
+                <div id="hold">    
+                    <div class="manager">All 1</div>
+                    <div class="manager">pending</div>
+                    <div class="manager">completed</div>
+
+                    <div class="sortContainer">
+                        
+                        <label for="sort">Sort:</label>
+                        <select id="sort" name="sort">
+                            <option value="name">Task name</option>
+                            <option value="date">Due date</option>
+                            <option value="priority">Priority</option>
+                        </select>
+                    </div>
+                </div> 
+                <div id="output">
+
+                </div>   
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

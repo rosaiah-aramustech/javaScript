@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Task</title>
+</head>
+<body>
+    <form action="/smartTask/submit" method="post">
+        <h4>Task Title</h4>
+        <input id="title" type="text" placeholder="enter task header">
+        <h4>Task Desicription</h4>
+        <textarea id="desicription" placeholder="provide task desicription"></textarea>
+        <h4>Task Due Date</h4>
+        <input id="date" type="date" placeholder="due date">
+        <h4>Task Technologies</h4>
+        <input id="technologies" type="text" placeholder="preferred technologies">
+        <button onclick="TaskAdded()">Submit</button>
+    </form>
+    <script src="./script.js"></script>
+</body>
+</html>
